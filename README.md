@@ -1,0 +1,31 @@
+# Hi, I'm Muhammad Shariq Qureshi 👋
+
+**Senior .NET Backend Engineer | Microservices | Payments & Fintech**
+
+Senior Software Engineer with **6+ years** of experience building resilient `.NET` backend systems across **digital payment gateways** (50,000+ daily requests at 99.9% availability) and **enterprise ATM banking** (7,000+ ATM fleet across leading banks).
+
+- 🔭 **Currently:** Building event-driven payment gateway microservices in **.NET 8** for **Swich** at Numbers.pk
+- 🏆 **Highlight:** Led backend development of the **HBL P@SHA ICT Award-winning iEngage** ATM engagement platform
+- 🛠️ **Core Stack:** `C#` • `.NET 8` • `ASP.NET Core` • `RabbitMQ` • `Redis` • `SQL Server` • `Microsoft Azure` • `Docker`
+- 🎯 **Specialties:** Payment Authorization & Settlement • Idempotency & Outbox Pattern • Caching & SQL Optimization • Azure DevOps CI/CD
+- 🌍 **Open to:** Senior .NET / Payments Backend roles (**UK / Europe Relocation** & **Remote**)
+- 📫 **Contact:** [meet.muhammadshariq@gmail.com](mailto:meet.muhammadshariq@gmail.com) • [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+
+---
+
+### 🚀 Featured Repositories
+
+| Project | Domain & Problem Solved | Tech Stack |
+| :--- | :--- | :--- |
+| **[PayFlow.Gateway](https://github.com/YOUR_USERNAME/PayFlow.Gateway)** | Idempotent payment authorization, settlement & refund microservices using Transactional Outbox and async messaging | `.NET 8`, `EF Core`, `RabbitMQ`, `Redis`, `SQL Server`, `Docker`, `NUnit` |
+| **[MerchantHooks](https://github.com/YOUR_USERNAME/MerchantHooks)** | Resilient merchant webhook dispatcher with HMAC-SHA256 signing, replay protection, exponential backoff & DLQ routing | `.NET 8`, `Polly`, `RabbitMQ`, `Swagger`, `Docker`, `NUnit` |
+| **[AtmSwitch.TransactionEngine](https://github.com/YOUR_USERNAME/AtmSwitch.TransactionEngine)** | Self-service banking switch simulator (QR cash withdrawal, biometric auth, core banking adapter & SQL tuning lab) | `.NET 8`, `T-SQL`, `REST/SOAP`, `Docker`, `NUnit` |
+
+---
+
+### 🧰 Technical Snapshot
+
+- **Backend & Architecture:** C#, .NET 8, ASP.NET Core Web API, Clean Architecture, Microservices, Event-Driven Architecture, SOLID
+- **Messaging & Caching:** RabbitMQ, Webhooks, Redis Distributed Caching, Idempotency & Outbox Patterns
+- **Data & Performance:** SQL Server, T-SQL, Stored Procedures, Query & Index Optimization
+- **Cloud & Delivery:** Microsoft Azure, Azure DevOps, GitHub Actions, Docker, xUnit / NUnit
