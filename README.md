@@ -9,7 +9,7 @@ Senior Software Engineer with **6+ years** of experience building resilient `.NE
 - 🛠️ **Core Stack:** `C#` • `.NET 8` • `ASP.NET Core` • `RabbitMQ` • `Redis` • `SQL Server` • `Microsoft Azure` • `Docker`
 - 🎯 **Specialties:** Payment Authorization & Settlement • Idempotency & Outbox Pattern • Caching & SQL Optimization • Azure DevOps CI/CD
 - 🌍 **Open to:** Senior .NET / Payments Backend roles (**UK / Europe Relocation** & **Remote**)
-- 📫 **Contact:** [meet.muhammadshariq@gmail.com](mailto:meet.muhammadshariq@gmail.com) • [GitHub](https://github.com/ShariqQureshi) • [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+- 📫 **Contact:** [meet.muhammadshariq@gmail.com](mailto:meet.muhammadshariq@gmail.com) • [GitHub](https://github.com/ShariqQureshi) • [LinkedIn](https://www.linkedin.com/in/muhammad-shariq-qureshi-b32540133)
 
 ---
 
