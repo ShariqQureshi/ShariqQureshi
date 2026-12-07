@@ -9,7 +9,7 @@ Senior Software Engineer with **6+ years** of experience building resilient `.NE
 - 🛠️ **Core Stack:** `C#` • `.NET 8` • `ASP.NET Core` • `RabbitMQ` • `Redis` • `SQL Server` • `Microsoft Azure` • `Docker`
 - 🎯 **Specialties:** Payment Authorization & Settlement • Idempotency & Outbox Pattern • Caching & SQL Optimization • Azure DevOps CI/CD
 - 🌍 **Open to:** Senior .NET / Payments Backend roles (**UK / Europe Relocation** & **Remote**)
-- 📫 **Contact:** [meet.muhammadshariq@gmail.com](mailto:meet.muhammadshariq@gmail.com) • [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+- 📫 **Contact:** [meet.muhammadshariq@gmail.com](mailto:meet.muhammadshariq@gmail.com) • [GitHub](https://github.com/ShariqQureshi) • [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE)
 
 ---
 
@@ -17,9 +17,10 @@ Senior Software Engineer with **6+ years** of experience building resilient `.NE
 
 | Project | Domain & Problem Solved | Tech Stack |
 | :--- | :--- | :--- |
-| **[PayFlow.Gateway](https://github.com/YOUR_USERNAME/PayFlow.Gateway)** | Idempotent payment authorization, settlement & refund microservices using Transactional Outbox and async messaging | `.NET 8`, `EF Core`, `RabbitMQ`, `Redis`, `SQL Server`, `Docker`, `NUnit` |
-| **[MerchantHooks](https://github.com/YOUR_USERNAME/MerchantHooks)** | Resilient merchant webhook dispatcher with HMAC-SHA256 signing, replay protection, exponential backoff & DLQ routing | `.NET 8`, `Polly`, `RabbitMQ`, `Swagger`, `Docker`, `NUnit` |
-| **[AtmSwitch.TransactionEngine](https://github.com/YOUR_USERNAME/AtmSwitch.TransactionEngine)** | Self-service banking switch simulator (QR cash withdrawal, biometric auth, core banking adapter & SQL tuning lab) | `.NET 8`, `T-SQL`, `REST/SOAP`, `Docker`, `NUnit` |
+| **[PayFlow.Gateway](https://github.com/ShariqQureshi/PayFlow.Gateway)** | Idempotent payment authorization, settlement & refund microservices using Transactional Outbox and async messaging | `.NET 8`, `EF Core`, `RabbitMQ`, `Redis`, `SQL Server`, `Docker`, `NUnit` |
+| **[MerchantHooks](https://github.com/ShariqQureshi/MerchantHooks)** | Resilient merchant webhook dispatcher with HMAC-SHA256 signing, replay protection, exponential backoff & DLQ routing | `.NET 8`, `Polly`, `RabbitMQ`, `Swagger`, `Docker`, `NUnit` |
+| **[AtmSwitch.TransactionEngine](https://github.com/ShariqQureshi/AtmSwitch.TransactionEngine)** | Self-service banking switch simulator (QR cash withdrawal, biometric auth, core banking adapter & SQL tuning lab) | `.NET 8`, `T-SQL`, `REST/SOAP`, `Docker`, `NUnit` |
+| **[SimpleHTR](https://github.com/ShariqQureshi/SimpleHTR)** | Public project repository (`ShariqQureshi/SimpleHTR`) | See repository README |
 
 ---
 
