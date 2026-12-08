@@ -8,7 +8,7 @@ Senior Software Engineer with **6+ years** of experience building resilient `.NE
 - 🏆 **Highlight:** Led backend development of the **HBL P@SHA ICT Award-winning iEngage** ATM engagement platform
 - 🛠️ **Core Stack:** `C#` • `.NET 8` • `ASP.NET Core` • `RabbitMQ` • `Redis` • `SQL Server` • `Microsoft Azure` • `Docker`
 - 🎯 **Specialties:** Payment Authorization & Settlement • Idempotency & Outbox Pattern • Caching & SQL Optimization • Azure DevOps CI/CD
-- 🌍 **Open to:** Senior .NET / Payments Backend roles (**UK / Europe Relocation** & **Remote**)
+- 🌍 **Open to:** Senior .NET / Payments Backend roles (**Relocation** & **Remote**)
 - 📫 **Contact:** [meet.muhammadshariq@gmail.com](mailto:meet.muhammadshariq@gmail.com) • [GitHub](https://github.com/ShariqQureshi) • [LinkedIn](https://www.linkedin.com/in/muhammad-shariq-qureshi-b32540133)
 
 ---
